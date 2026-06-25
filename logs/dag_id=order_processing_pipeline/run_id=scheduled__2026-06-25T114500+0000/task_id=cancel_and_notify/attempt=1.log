@@ -1,0 +1,47 @@
+[2026-06-25T11:50:15.880+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-25T11:50:16.165+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: order_processing_pipeline.cancel_and_notify scheduled__2026-06-25T11:45:00+00:00 [queued]>
+[2026-06-25T11:50:16.178+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: order_processing_pipeline.cancel_and_notify scheduled__2026-06-25T11:45:00+00:00 [queued]>
+[2026-06-25T11:50:16.179+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-25T11:50:16.196+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): cancel_and_notify> on 2026-06-25 11:45:00+00:00
+[2026-06-25T11:50:16.207+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=311) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-25T11:50:16.210+0000] {standard_task_runner.py:63} INFO - Started process 313 to run task
+[2026-06-25T11:50:16.209+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'order_processing_pipeline', 'cancel_and_notify', 'scheduled__2026-06-25T11:45:00+00:00', '--job-id', '39', '--raw', '--subdir', 'DAGS_FOLDER/order_processing_dag.py', '--cfg-path', '/tmp/tmpabs0roo3']
+[2026-06-25T11:50:16.212+0000] {standard_task_runner.py:91} INFO - Job 39: Subtask cancel_and_notify
+[2026-06-25T11:50:16.304+0000] {task_command.py:426} INFO - Running <TaskInstance: order_processing_pipeline.cancel_and_notify scheduled__2026-06-25T11:45:00+00:00 [running]> on host 6703679d545e
+[2026-06-25T11:50:16.429+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='order_processing_pipeline' AIRFLOW_CTX_TASK_ID='cancel_and_notify' AIRFLOW_CTX_EXECUTION_DATE='2026-06-25T11:45:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-25T11:45:00+00:00'
+[2026-06-25T11:50:16.432+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-25T11:50:17.030+0000] {db_helper.py:130} INFO - Upserted 25 orders for batch batch_20260625_115003
+[2026-06-25T11:50:17.031+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-21916BDA | customer=krishnashanker@example.net | Order ORD-21916BDA — Order Cancelled
+[2026-06-25T11:50:17.037+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-42071A17 | customer=parekhvaishnavi@example.org | Order ORD-42071A17 — Order Cancelled
+[2026-06-25T11:50:17.047+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-8C4005B2 | customer=muttiarin@example.org | Order ORD-8C4005B2 — Order Cancelled
+[2026-06-25T11:50:17.059+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-85359BEA | customer=hwali@example.org | Order ORD-85359BEA — Order Cancelled
+[2026-06-25T11:50:17.072+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-AE7A065D | customer=bimalanagi@example.com | Order ORD-AE7A065D — Order Cancelled
+[2026-06-25T11:50:17.083+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-A44A4295 | customer=gerajatin@example.net | Order ORD-A44A4295 — Order Cancelled
+[2026-06-25T11:50:17.094+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-8024539B | customer=harrisondeshmukh@example.net | Order ORD-8024539B — Order Cancelled
+[2026-06-25T11:50:17.106+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-9C3D86C3 | customer=praneeldass@example.net | Order ORD-9C3D86C3 — Order Cancelled
+[2026-06-25T11:50:17.116+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-1DE0B791 | customer=user157@mailinator.com | Order ORD-1DE0B791 — Order Cancelled
+[2026-06-25T11:50:17.126+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-E2A0CFAC | customer=chatresh01@example.org | Order ORD-E2A0CFAC — Order Cancelled
+[2026-06-25T11:50:17.137+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-F59CE3A6 | customer=ojasvikeer@example.org | Order ORD-F59CE3A6 — Order Cancelled
+[2026-06-25T11:50:17.150+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-3A27C314 | customer=advik19@example.org | Order ORD-3A27C314 — Order Cancelled
+[2026-06-25T11:50:17.160+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-29383A84 | customer=modyavi@example.com | Order ORD-29383A84 — Order Cancelled
+[2026-06-25T11:50:17.170+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-B552DC93 | customer=user846@mailinator.com | Order ORD-B552DC93 — Order Cancelled
+[2026-06-25T11:50:17.180+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-0F91D13C | customer=chaudhrybaljiwan@example.org | Order ORD-0F91D13C — Order Cancelled
+[2026-06-25T11:50:17.193+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-5EC58EF3 | customer=yutika33@example.com | Order ORD-5EC58EF3 — Order Cancelled
+[2026-06-25T11:50:17.204+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-F4F35F6B | customer=onkarchaudhry@example.org | Order ORD-F4F35F6B — Order Cancelled
+[2026-06-25T11:50:17.215+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-D26CB354 | customer=gaurikamannan@example.net | Order ORD-D26CB354 — Order Cancelled
+[2026-06-25T11:50:17.226+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-6607C6B0 | customer=pallaindrajit@example.com | Order ORD-6607C6B0 — Order Cancelled
+[2026-06-25T11:50:17.238+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-8113E459 | customer=balendraravel@example.com | Order ORD-8113E459 — Order Cancelled
+[2026-06-25T11:50:17.248+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-66102CD3 | customer=sanghanathaniel@example.org | Order ORD-66102CD3 — Order Cancelled
+[2026-06-25T11:50:17.259+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-A0F25332 | customer=anirudh87@example.net | Order ORD-A0F25332 — Order Cancelled
+[2026-06-25T11:50:17.270+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-82B2614A | customer=nidhibuch@example.org | Order ORD-82B2614A — Order Cancelled
+[2026-06-25T11:50:17.289+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-089F330E | customer=januja62@example.net | Order ORD-089F330E — Order Cancelled
+[2026-06-25T11:50:17.301+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_CANCELLED] order=ORD-79AF6276 | customer=badalpriya@example.com | Order ORD-79AF6276 — Order Cancelled
+[2026-06-25T11:50:17.318+0000] {order_processing_dag.py:306} WARNING - ❌ Cancelled 25 orders for batch batch_20260625_115003
+[2026-06-25T11:50:17.318+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-06-25T11:50:17.319+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-25T11:50:17.333+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=order_processing_pipeline, task_id=cancel_and_notify, run_id=scheduled__2026-06-25T11:45:00+00:00, execution_date=20260625T114500, start_date=20260625T115016, end_date=20260625T115017
+[2026-06-25T11:50:17.390+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-25T11:50:17.426+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-25T11:50:17.430+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

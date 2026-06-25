@@ -1,0 +1,51 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method
+ORD-24642FB5,CUST-4745,yswaminathan@example.net,P006,Levi's 501 Jeans,4,3323.67,13294.68,2026-06-25T11:08:59.734989,"345, Sani Chowk, Gulbarga-640282",net_banking
+ORD-1D4B8951,CUST-6938,onigam@example.org,P009,Instant Pot Duo,1,10948.66,10948.66,2026-06-25T11:07:59.735230,"990, Kalita Road, Ichalkaranji-276673",cod
+ORD-FBD7B7BA,CUST-5998,user249@mailinator.com,P003,Sony WH-1000XM5 Headphones,2,26022.04,52044.08,2026-06-25T11:23:59.735327,"54, Varma Path, Ichalkaranji 396964",wallet
+ORD-2D4B6CF0,CUST-6304,praneel19@example.com,P005,Nike Air Max Shoes,2,9496.66,18993.32,2026-06-25T11:42:59.735407,"99/55, Borah Street, Sikar-163240",debit_card
+ORD-85220DCD,CUST-7543,user598@mailinator.com,P002,Samsung Galaxy S24,-6,78787.42,236362.26,2026-06-25T11:23:59.735479,"56, Suresh Path, Chennai 795757",credit_card
+ORD-8D6A706A,CUST-5394,kcheema@example.net,P009,Instant Pot Duo,3,9181.87,27545.61,2026-06-25T11:15:59.735549,"811, Dhillon Zila, Tirunelveli 897290",credit_card
+ORD-EE01CA9E,CUST-5709,user581@mailinator.com,P002,Samsung Galaxy S24,4,72338.95,289355.8,2026-06-25T11:13:59.735619,"H.No. 78, Walia Circle, Udaipur-382321",crypto_lol
+ORD-D43D8AC5,CUST-8360,dayalcaleb@example.com,P014,Coffee Maker Philips,2,6018.17,12036.34,2026-06-25T11:11:59.735688,"216, Peri Ganj, Bidhannagar-224021",cod
+ORD-C10FE26B,CUST-4772,ganesanmitesh@example.org,P011,Yoga Mat Premium,5,1278.91,6394.55,2026-06-25T11:02:59.735761,"767, Biswas Nagar, Bongaigaon-152922",upi
+ORD-DE9671AA,CUST-9784,dev00@example.net,P003,Sony WH-1000XM5 Headphones,1,25726.02,25726.02,2026-06-25T11:04:59.735824,"15/879, Chandra Path, Kishanganj 488681",crypto_lol
+ORD-CD047FA0,CUST-8248,kalpitseshadri@example.net,P007,HP Laptop 15s,-2,51602.54,51602.54,2026-06-25T11:38:59.735891,"H.No. 115, Yadav Street, Akola 126636",net_banking
+ORD-7026E989,CUST-6614,qamble@example.net,P001,iPhone 15 Pro,3,147478.37,442435.11,2026-06-25T10:56:59.735958,"040, Sharaf Road, Bihar Sharif 606708",upi
+ORD-97F14268,CUST-2740,siddharth44@example.com,P011,Yoga Mat Premium,1,1221.07,1221.07,2026-06-25T11:06:59.736023,"69/076, Garg, Gangtok-150058",crypto_lol
+ORD-77B710A2,CUST-6132,sarmalibni@example.net,P008,Kindle Paperwhite,5,13337.73,66688.65,2026-06-25T10:55:59.736090,"71, Prashad Road, Katihar-533315",upi
+ORD-5AF4BB94,CUST-8514,praneel67@example.net,P002,Samsung Galaxy S24,5,78371.78,391858.9,2026-06-25T11:30:59.736153,"H.No. 578, Jain Nagar, Aurangabad 376661",debit_card
+ORD-3F5075AB,CUST-3553,rachana56@example.com,P012,Gaming Chair DXRacer,5,20727.94,103639.7,2026-06-25T11:40:59.736248,"99, Khare Circle, Guntur 895636",upi
+ORD-3621DE8C,CUST-3461,tgoyal@example.com,P006,Levi's 501 Jeans,2,3266.65,6533.3,2026-06-25T10:56:59.736356,"H.No. 917, Seth, Rajkot-934290",cod
+ORD-92279BD8,CUST-3505,aratta@example.net,P004,Apple AirPods Pro,45,25794.42,1160748.9,2026-06-25T11:40:59.736420,"H.No. 11, Bassi, Mira-Bhayandar 796644",debit_card
+ORD-BF50ACCA,CUST-4784,not-an-email,P012,Gaming Chair DXRacer,4,22487.92,89951.68,2026-06-25T11:36:59.736491,"628, Sibal Zila, Karaikudi 461558",upi
+ORD-09F55200,CUST-8721,dixitekaraj@example.net,P014,Coffee Maker Philips,2,6744.17,13488.34,2026-06-25T10:52:59.736556,"H.No. 61, Kade Chowk, Bhubaneswar-402028",upi
+ORD-0DA8220B,CUST-7445,nicholaskala@example.com,P008,Kindle Paperwhite,3,13084.65,39253.95,2026-06-25T11:20:59.736618,"15, Rege Chowk, Rajpur Sonarpur-360561",wallet
+ORD-F69C3FCB,CUST-4004,gluthra@example.com,P010,Canon EOS R50 Camera,2,66445.34,132890.68,2026-06-25T10:50:59.736678,"H.No. 513, Sarraf Path, Avadi 476420",wallet
+ORD-DDF53AE6,CUST-4522,om62@example.org,P001,iPhone 15 Pro,5,132047.34,660236.7,2026-06-25T11:27:59.736738,"07/083, Naidu Nagar, Moradabad-496180",credit_card
+ORD-04961F9A,CUST-8993,user466@mailinator.com,P014,Coffee Maker Philips,1,6509.59,6509.59,2026-06-25T11:18:59.736801,"60/55, Dasgupta Road, Dindigul-761247",wallet
+ORD-C70D63FA,CUST-5910,dakshesh91@example.net,P013,USB-C Hub 7-in-1,3,2723.88,8171.64,2026-06-25T11:26:59.736867,"66/755, Manne Road, Shivpuri-446051",net_banking
+ORD-B5037E6E,CUST-4208,htoor@example.com,P015,Running Shoes Adidas,-4,6967.33,6967.33,2026-06-25T10:58:59.736928,"92/185, Vasa Chowk, Muzaffarpur-238928",net_banking
+ORD-7F802B7B,CUST-9054,nsen@example.net,P008,Kindle Paperwhite,5,14357.61,71788.05,2026-06-25T11:19:59.736992,"H.No. 719, Dani Path, Tenali 257177",credit_card
+ORD-320FE0D4,CUST-1055,user950@mailinator.com,P001,iPhone 15 Pro,4,135802.3,543209.2,2026-06-25T11:09:59.737054,"62, Pai Street, Solapur-670488",credit_card
+ORD-793117CB,CUST-7843,aarnajhaveri@example.com,P005,Nike Air Max Shoes,4,34837.335,139349.34,2026-06-25T11:43:59.737114,"388, Chad Zila, Aurangabad-047462",credit_card
+ORD-6F1379FD,CUST-8268,user555@mailinator.com,P013,USB-C Hub 7-in-1,1,0,0,2026-06-25T11:46:59.737177,"82, Narayanan Circle, Dehradun 100769",upi
+ORD-E6FF7585,CUST-1068,devansh18@example.net,P007,HP Laptop 15s,4,54530.67,218122.68,2026-06-25T11:45:59.737238,"48, Balay Zila, Miryalaguda 517807",debit_card
+ORD-E1720428,CUST-3465,anyareddy@example.net,P003,Sony WH-1000XM5 Headphones,2,23971.65,47943.3,2026-06-25T11:28:59.737298,"685, Dhaliwal Ganj, Danapur 243639",upi
+ORD-0F30DB4D,CUST-2119,ansh58@example.net,P014,Coffee Maker Philips,2,6114.05,12228.1,2026-06-25T10:53:59.737357,"88, Ahuja Chowk, Bellary 725918",credit_card
+ORD-796812C0,CUST-5877,snigam@example.net,P014,Coffee Maker Philips,38,6245.23,237318.74,2026-06-25T11:45:59.737418,"H.No. 141, Banik Ganj, Gwalior 292387",debit_card
+ORD-9D5B97C1,CUST-7488,nsinha@example.net,P003,Sony WH-1000XM5 Headphones,4,25765.22,103060.88,2026-06-25T11:10:59.737483,"48, Choudhary Zila, Jalandhar 409780",upi
+ORD-08C6E27D,CUST-1590,tankanmol@example.org,P002,Samsung Galaxy S24,3,83092.31,249276.93,2026-06-25T11:33:59.737544,"42, Rao Circle, Jehanabad 874381",credit_card
+ORD-CECC2259,CUST-6268,yutika22@example.com,P015,Running Shoes Adidas,4,7479.79,29919.16,2026-06-25T10:58:59.737604,"36, Lad Street, Parbhani 778600",credit_card
+ORD-CAACD8AD,CUST-3875,fkunda@example.com,P010,Canon EOS R50 Camera,1,61472.4,61472.4,2026-06-25T11:18:59.737661,"892, Bakshi, Delhi 151926",cod
+ORD-DF3B5B6C,CUST-6882,saumya82@example.net,P002,Samsung Galaxy S24,5,82895.26,414476.3,2026-06-25T11:11:59.737719,"H.No. 41, Saini Circle, Purnia-699633",debit_card
+ORD-468AE6DD,CUST-5439,oshapall@example.net,P012,Gaming Chair DXRacer,36,24104.49,867761.64,2026-06-25T11:40:59.737777,"H.No. 99, Nath Marg, Kollam-175467",credit_card
+ORD-E2AA1FA1,CUST-2156,raghavanwriddhish@example.net,P003,Sony WH-1000XM5 Headphones,5,23442.35,117211.75,2026-06-25T11:46:59.737840,"71, Korpal Street, Khora -781706",net_banking
+ORD-387520B7,CUST-6278,kiaan55@example.org,P013,USB-C Hub 7-in-1,-8,2668.84,13344.2,2026-06-25T11:13:59.737898,"064, Seshadri Ganj, Tiruchirappalli 842566",wallet
+ORD-E4350D0B,CUST-5541,user967@mailinator.com,P015,Running Shoes Adidas,3,7238.81,21716.43,2026-06-25T11:40:59.737958,"H.No. 26, Thakur Circle, Gorakhpur-314637",debit_card
+ORD-16CCFCBE,CUST-2595,parekhyashasvi@example.com,P002,Samsung Galaxy S24,4,73753.23,295012.92,2026-06-25T11:38:59.738020,"64/874, Sagar Ganj, Hazaribagh 314279",crypto_lol
+ORD-0576538E,CUST-6725,suhani31@example.net,P002,Samsung Galaxy S24,3,78592.19,235776.57,2026-06-25T11:00:59.738082,"01/360, Wadhwa Road, Kottayam 920314",upi
+ORD-2AE5E85A,CUST-8906,georgesavant@example.com,P015,Running Shoes Adidas,4,7111.49,28445.96,2026-06-25T11:37:59.738148,"H.No. 359, Naidu Street, Madanapalle-737193",crypto_lol
+ORD-36C4D3D6,CUST-2531,user767@mailinator.com,P013,USB-C Hub 7-in-1,2,2678.42,5356.84,2026-06-25T11:17:59.738283,,cod
+ORD-F4A6F052,CUST-8365,jchoudhary@example.com,P012,Gaming Chair DXRacer,3,22846.64,68539.92,2026-06-25T10:53:59.738366,"041, Behl Circle, Gulbarga 828026",credit_card
+ORD-CCD3F45E,CUST-2814,lsuresh@example.net,P014,Coffee Maker Philips,2,6178.51,12357.02,2026-06-25T11:09:59.738435,"97/166, Venkataraman Nagar, Bhusawal 037803",wallet
+ORD-8D3CFA63,CUST-3051,williamwalia@example.org,P002,Samsung Galaxy S24,2,76304.54,152609.08,2026-06-25T11:46:59.738504,,net_banking

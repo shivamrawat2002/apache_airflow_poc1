@@ -1,0 +1,21 @@
+[2026-06-25T11:43:28.599+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-25T11:43:28.623+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_order_summary.generate_report scheduled__2026-06-24T00:00:00+00:00 [queued]>
+[2026-06-25T11:43:28.632+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_order_summary.generate_report scheduled__2026-06-24T00:00:00+00:00 [queued]>
+[2026-06-25T11:43:28.633+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-06-25T11:43:28.834+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): generate_report> on 2026-06-24 00:00:00+00:00
+[2026-06-25T11:43:28.843+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=121) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-25T11:43:28.845+0000] {standard_task_runner.py:63} INFO - Started process 123 to run task
+[2026-06-25T11:43:28.844+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'daily_order_summary', 'generate_report', 'scheduled__2026-06-24T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/daily_summary_dag.py', '--cfg-path', '/tmp/tmptl8gg0av']
+[2026-06-25T11:43:28.847+0000] {standard_task_runner.py:91} INFO - Job 6: Subtask generate_report
+[2026-06-25T11:43:28.898+0000] {task_command.py:426} INFO - Running <TaskInstance: daily_order_summary.generate_report scheduled__2026-06-24T00:00:00+00:00 [running]> on host 6703679d545e
+[2026-06-25T11:43:28.996+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='daily_order_summary' AIRFLOW_CTX_TASK_ID='generate_report' AIRFLOW_CTX_EXECUTION_DATE='2026-06-24T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-24T00:00:00+00:00'
+[2026-06-25T11:43:29.000+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-25T11:43:29.051+0000] {daily_summary_dag.py:115} INFO - 📋 Reports written → /opt/***/data/reports/latest_summary.json, /opt/***/data/reports/summary_20260625_114329.json
+[2026-06-25T11:43:29.068+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-06-25T11:43:29.069+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-25T11:43:29.082+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_order_summary, task_id=generate_report, run_id=scheduled__2026-06-24T00:00:00+00:00, execution_date=20260624T000000, start_date=20260625T114328, end_date=20260625T114329
+[2026-06-25T11:43:29.140+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-25T11:43:29.162+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-25T11:43:29.165+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

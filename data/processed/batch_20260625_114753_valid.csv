@@ -1,0 +1,20 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method,validation_error,status,fraud_score,fraud_flagged
+ORD-DC60CB25,CUST-3150,user789@mailinator.com,P012,Gaming Chair DXRacer,1,20495.69,20495.69,2026-06-25T11:11:27.567861,"43/07, Khosla Path, Jehanabad 657082",upi,,fraud_cleared,0.3,False
+ORD-552A7F03,CUST-3237,qdyal@example.com,P012,Gaming Chair DXRacer,4,23564.96,94259.84,2026-06-25T10:55:27.568022,"40/539, Anne Marg, Latur-015637",debit_card,,fraud_cleared,0.35,False
+ORD-FA51DF6C,CUST-4499,deepa65@example.org,P014,Coffee Maker Philips,5,6387.99,31939.95,2026-06-25T11:22:27.568288,"33/765, Maharaj Zila, Kalyan-Dombivli 726122",cod,,fraud_cleared,0.3,False
+ORD-968E1217,CUST-9266,hemasubramanian@example.net,P011,Yoga Mat Premium,4,1238.34,4953.36,2026-06-25T11:15:27.568369,"45/08, Magar Ganj, Mangalore 092650",credit_card,,fraud_cleared,0.0,False
+ORD-1972ABB5,CUST-7142,kohligagan@example.net,P012,Gaming Chair DXRacer,5,23223.7,116118.5,2026-06-25T11:19:27.568436,"H.No. 42, Chana Road, Gudivada 466088",upi,,fraud_cleared,0.35,False
+ORD-A5A62B0D,CUST-6120,maanavjhaveri@example.net,P015,Running Shoes Adidas,2,7107.8,14215.6,2026-06-25T11:07:27.568504,"55, Nath Chowk, Darbhanga 710442",upi,,fraud_cleared,0.0,False
+ORD-6F96ACBD,CUST-3560,anvi01@example.com,P003,Sony WH-1000XM5 Headphones,5,22916.53,114582.65,2026-06-25T11:33:27.568633,"82, Muni Path, Belgaum 677286",debit_card,,fraud_cleared,0.35,False
+ORD-B3FBEE2A,CUST-8105,borayachana@example.org,P009,Instant Pot Duo,4,10893.67,43574.68,2026-06-25T10:56:27.568763,"22/249, Lal Road, Morena-439865",credit_card,,fraud_cleared,0.15,False
+ORD-A3066A31,CUST-1452,noah86@example.com,P008,Kindle Paperwhite,3,15372.48,46117.44,2026-06-25T11:15:27.568832,"40/51, Char Path, Bhagalpur 215814",upi,,fraud_cleared,0.15,False
+ORD-D742BFC2,CUST-5276,dominicpandey@example.org,P015,Running Shoes Adidas,5,7171.77,35858.85,2026-06-25T10:56:27.568896,"H.No. 801, Wali Ganj, Kakinada 861190",credit_card,,fraud_cleared,0.15,False
+ORD-80E8CB8A,CUST-6840,wpatel@example.net,P007,HP Laptop 15s,3,55922.62,167767.86,2026-06-25T11:33:27.568958,"10, Dube Marg, Vijayawada 826923",credit_card,,fraud_cleared,0.35,False
+ORD-2D26A04E,CUST-8429,kalladeepa@example.org,P012,Gaming Chair DXRacer,1,23129.45,23129.45,2026-06-25T10:44:27.569019,"H.No. 006, Badami Circle, Tumkur-380671",wallet,,fraud_cleared,0.0,False
+ORD-175E77EE,CUST-2370,kchopra@example.com,P005,Nike Air Max Shoes,4,8789.56,35158.24,2026-06-25T11:00:27.569283,"10/66, Iyer Circle, Sultan Pur Majra-251908",debit_card,,fraud_cleared,0.15,False
+ORD-D06FF09B,CUST-4817,fradochada@example.net,P001,iPhone 15 Pro,2,129086.64,258173.28,2026-06-25T11:30:27.569423,"79, Buch Ganj, Nanded 432457",wallet,,fraud_cleared,0.35,False
+ORD-74C3A6A2,CUST-2127,madansai@example.org,P012,Gaming Chair DXRacer,4,22358.67,89434.68,2026-06-25T10:42:27.569549,"17/705, Pandey Circle, Nanded-591188",net_banking,,fraud_cleared,0.35,False
+ORD-0E2C67D9,CUST-6145,mahikabhakta@example.org,P014,Coffee Maker Philips,5,6803.32,34016.6,2026-06-25T11:15:27.569674,"H.No. 88, Chaudhary Road, Latur 189989",cod,,fraud_cleared,0.3,False
+ORD-34354A5B,CUST-2847,ssaini@example.org,P006,Levi's 501 Jeans,1,113524.5,113524.5,2026-06-25T11:40:27.569737,"23, Karpe Circle, Adoni-616567",debit_card,,fraud_cleared,0.35,False
+ORD-959FB704,CUST-1673,falguni32@example.net,P013,USB-C Hub 7-in-1,1,2349.14,2349.14,2026-06-25T11:17:27.569861,"H.No. 329, Kashyap, Khora -137979",cod,,fraud_cleared,0.15,False
+ORD-BDA57F22,CUST-7107,seshadriishani@example.org,P012,Gaming Chair DXRacer,2,44095.085,88190.17,2026-06-25T11:12:27.569924,"20/85, Chakrabarti Zila, Erode 993428",credit_card,,fraud_cleared,0.35,False

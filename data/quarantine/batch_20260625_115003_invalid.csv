@@ -1,0 +1,6 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method,validation_error,status
+ORD-09CAB16B,CUST-4259,fitanchada@example.com,P010,Canon EOS R50 Camera,-1,71306.75,285227.0,2026-06-25T11:37:46.836210,"85/46, Palla Nagar, Guntakal 052063",cod,quantity must be > 0,rejected
+ORD-F10C102D,CUST-2480,bhagateshana@example.org,P001,iPhone 15 Pro,-6,121743.86,608719.3,2026-06-25T11:23:46.836804,"480, Vala Chowk, Bhatpara 219742",credit_card,quantity must be > 0,rejected
+ORD-20AFD612,CUST-4228,ymaster@example.net,P005,Nike Air Max Shoes,1,9613.54,9613.54,2026-06-25T10:56:46.837622,,wallet,missing shipping_address,rejected
+ORD-AFDA1D04,CUST-7127,not-an-email,P012,Gaming Chair DXRacer,47,22306.04,1048383.88,2026-06-25T11:40:46.837697,"23/23, Vohra Road, Nashik 878377",cod,invalid customer_email,rejected
+ORD-D16E0823,CUST-9657,not-an-email,P015,Running Shoes Adidas,3,6889.1,20667.3,2026-06-25T11:06:46.838096,"H.No. 757, Ghosh Path, Gulbarga 021499",wallet,invalid customer_email,rejected

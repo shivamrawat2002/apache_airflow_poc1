@@ -1,0 +1,25 @@
+[2026-06-25T11:52:22.828+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-25T11:52:23.044+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: order_processing_pipeline.branch_on_validation manual__2026-06-25T11:52:15+00:00 [queued]>
+[2026-06-25T11:52:23.052+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: order_processing_pipeline.branch_on_validation manual__2026-06-25T11:52:15+00:00 [queued]>
+[2026-06-25T11:52:23.053+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-25T11:52:23.065+0000] {taskinstance.py:2330} INFO - Executing <Task(BranchPythonOperator): branch_on_validation> on 2026-06-25 11:52:15+00:00
+[2026-06-25T11:52:23.075+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=443) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-25T11:52:23.077+0000] {standard_task_runner.py:63} INFO - Started process 445 to run task
+[2026-06-25T11:52:23.076+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'order_processing_pipeline', 'branch_on_validation', 'manual__2026-06-25T11:52:15+00:00', '--job-id', '76', '--raw', '--subdir', 'DAGS_FOLDER/order_processing_dag.py', '--cfg-path', '/tmp/tmpzsid397c']
+[2026-06-25T11:52:23.080+0000] {standard_task_runner.py:91} INFO - Job 76: Subtask branch_on_validation
+[2026-06-25T11:52:23.139+0000] {task_command.py:426} INFO - Running <TaskInstance: order_processing_pipeline.branch_on_validation manual__2026-06-25T11:52:15+00:00 [running]> on host 6703679d545e
+[2026-06-25T11:52:23.239+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='order_processing_pipeline' AIRFLOW_CTX_TASK_ID='branch_on_validation' AIRFLOW_CTX_EXECUTION_DATE='2026-06-25T11:52:15+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-25T11:52:15+00:00'
+[2026-06-25T11:52:23.242+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-25T11:52:23.258+0000] {baseoperator.py:399} WARNING - BranchPythonOperator.execute cannot be called outside TaskInstance!
+[2026-06-25T11:52:23.275+0000] {order_processing_dag.py:136} INFO - 18 valid orders — proceeding to checks.
+[2026-06-25T11:52:23.275+0000] {python.py:237} INFO - Done. Returned value was: ['order_checks.check_payment', 'order_checks.check_inventory', 'order_checks.detect_fraud']
+[2026-06-25T11:52:23.276+0000] {branch.py:36} INFO - Branch into ['order_checks.check_payment', 'order_checks.check_inventory', 'order_checks.detect_fraud']
+[2026-06-25T11:52:23.277+0000] {skipmixin.py:178} INFO - Following branch ['order_checks.check_payment', 'order_checks.check_inventory', 'order_checks.detect_fraud']
+[2026-06-25T11:52:23.321+0000] {skipmixin.py:246} INFO - Skipping tasks [('no_valid_orders', -1)]
+[2026-06-25T11:52:23.360+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-25T11:52:23.393+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=order_processing_pipeline, task_id=branch_on_validation, run_id=manual__2026-06-25T11:52:15+00:00, execution_date=20260625T115215, start_date=20260625T115223, end_date=20260625T115223
+[2026-06-25T11:52:23.452+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-25T11:52:23.494+0000] {taskinstance.py:3498} INFO - 3 downstream tasks scheduled from follow-on schedule check
+[2026-06-25T11:52:23.496+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

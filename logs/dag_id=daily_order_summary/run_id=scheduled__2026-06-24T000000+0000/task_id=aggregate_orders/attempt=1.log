@@ -1,0 +1,22 @@
+[2026-06-25T11:43:26.761+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-25T11:43:26.782+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_order_summary.aggregate_orders scheduled__2026-06-24T00:00:00+00:00 [queued]>
+[2026-06-25T11:43:26.792+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_order_summary.aggregate_orders scheduled__2026-06-24T00:00:00+00:00 [queued]>
+[2026-06-25T11:43:26.794+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-06-25T11:43:26.993+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): aggregate_orders> on 2026-06-24 00:00:00+00:00
+[2026-06-25T11:43:27.003+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=118) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-25T11:43:27.006+0000] {standard_task_runner.py:63} INFO - Started process 120 to run task
+[2026-06-25T11:43:27.005+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'daily_order_summary', 'aggregate_orders', 'scheduled__2026-06-24T00:00:00+00:00', '--job-id', '5', '--raw', '--subdir', 'DAGS_FOLDER/daily_summary_dag.py', '--cfg-path', '/tmp/tmp2kw4jy3p']
+[2026-06-25T11:43:27.008+0000] {standard_task_runner.py:91} INFO - Job 5: Subtask aggregate_orders
+[2026-06-25T11:43:27.067+0000] {task_command.py:426} INFO - Running <TaskInstance: daily_order_summary.aggregate_orders scheduled__2026-06-24T00:00:00+00:00 [running]> on host 6703679d545e
+[2026-06-25T11:43:27.152+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='daily_order_summary' AIRFLOW_CTX_TASK_ID='aggregate_orders' AIRFLOW_CTX_EXECUTION_DATE='2026-06-24T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-24T00:00:00+00:00'
+[2026-06-25T11:43:27.154+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-25T11:43:27.175+0000] {db_helper.py:59} INFO - Database initialized at /opt/***/data/orders.db
+[2026-06-25T11:43:27.213+0000] {daily_summary_dag.py:59} INFO - 📊 Aggregated 0 total orders | Shipped: 0 | Cancelled: 0 | Fraud: 0 | Revenue: ₹0.00
+[2026-06-25T11:43:27.213+0000] {python.py:237} INFO - Done. Returned value was: {'total_orders': 0, 'total_revenue': 0.0, 'shipped': 0, 'cancelled': 0, 'fraud_flagged': 0, 'rejected': 0, 'total_fraud': 0, 'avg_order_value': 0.0}
+[2026-06-25T11:43:27.214+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-25T11:43:27.233+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_order_summary, task_id=aggregate_orders, run_id=scheduled__2026-06-24T00:00:00+00:00, execution_date=20260624T000000, start_date=20260625T114326, end_date=20260625T114327
+[2026-06-25T11:43:27.260+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-25T11:43:27.287+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-25T11:43:27.289+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

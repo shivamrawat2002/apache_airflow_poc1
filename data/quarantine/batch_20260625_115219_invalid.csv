@@ -1,0 +1,3 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method,validation_error,status
+ORD-FC1322CA,CUST-7908,vihaan06@example.org,P001,iPhone 15 Pro,5,140915.37,704576.85,2026-06-25T11:07:47.469077,,wallet,missing shipping_address,rejected
+ORD-A6B10988,CUST-2373,lokeparth@example.org,P002,Samsung Galaxy S24,5,82598.88,412994.4,2026-06-25T11:35:47.469724,,cod,missing shipping_address,rejected

@@ -1,0 +1,4 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method,validation_error,status
+ORD-DF9642A1,CUST-7863,not-an-email,P014,Coffee Maker Philips,43,6508.35,279859.05,2026-06-25T11:12:30.114380,"H.No. 46, Parikh Marg, Srikakulam 242939",upi,invalid customer_email,rejected
+ORD-242ED831,CUST-2630,wdesai@example.com,P007,HP Laptop 15s,-9,49985.22,149955.66,2026-06-25T11:43:30.114587,"25, Mishra Nagar, Kottayam-488022",wallet,quantity must be > 0,rejected
+ORD-C07638DA,CUST-3377,not-an-email,P006,Levi's 501 Jeans,1,3227.19,3227.19,2026-06-25T11:45:30.115098,"H.No. 16, Bains Nagar, Dibrugarh 118966",debit_card,invalid customer_email,rejected

@@ -1,0 +1,2 @@
+# Generated summary reports (JSON + CSV) and notification logs are stored here.
+# The dashboard reads latest_summary.json and latest_orders.csv from this directory.

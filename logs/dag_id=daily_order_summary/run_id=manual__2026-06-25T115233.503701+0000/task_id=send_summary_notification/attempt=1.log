@@ -1,0 +1,40 @@
+[2026-06-25T11:52:38.999+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-25T11:52:39.044+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: daily_order_summary.send_summary_notification manual__2026-06-25T11:52:33.503701+00:00 [queued]>
+[2026-06-25T11:52:39.283+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: daily_order_summary.send_summary_notification manual__2026-06-25T11:52:33.503701+00:00 [queued]>
+[2026-06-25T11:52:39.284+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 2
+[2026-06-25T11:52:39.300+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): send_summary_notification> on 2026-06-25 11:52:33.503701+00:00
+[2026-06-25T11:52:39.312+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=480) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-25T11:52:39.314+0000] {standard_task_runner.py:63} INFO - Started process 482 to run task
+[2026-06-25T11:52:39.315+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'daily_order_summary', 'send_summary_notification', 'manual__2026-06-25T11:52:33.503701+00:00', '--job-id', '86', '--raw', '--subdir', 'DAGS_FOLDER/daily_summary_dag.py', '--cfg-path', '/tmp/tmpzjxgxl0k']
+[2026-06-25T11:52:39.320+0000] {standard_task_runner.py:91} INFO - Job 86: Subtask send_summary_notification
+[2026-06-25T11:52:39.410+0000] {task_command.py:426} INFO - Running <TaskInstance: daily_order_summary.send_summary_notification manual__2026-06-25T11:52:33.503701+00:00 [running]> on host 6703679d545e
+[2026-06-25T11:52:39.576+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='daily_order_summary' AIRFLOW_CTX_TASK_ID='send_summary_notification' AIRFLOW_CTX_EXECUTION_DATE='2026-06-25T11:52:33.503701+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-25T11:52:33.503701+00:00'
+[2026-06-25T11:52:39.579+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-25T11:52:39.645+0000] {notifier.py:59} INFO - [INFO] [DAILY_SUMMARY] order=- | customer=- | 📊 Daily Order Summary
+────────────────────────────────────────
+Total Orders  : 120
+Shipped       : 0
+Cancelled     : 90
+Fraud Flagged : 13
+Rejected      : 17
+Total Revenue : ₹18,965,895.50
+Avg Order Val : ₹158,049.13
+────────────────────────────────────────
+[2026-06-25T11:52:39.653+0000] {daily_summary_dag.py:146} INFO - 📊 Daily Order Summary
+────────────────────────────────────────
+Total Orders  : 120
+Shipped       : 0
+Cancelled     : 90
+Fraud Flagged : 13
+Rejected      : 17
+Total Revenue : ₹18,965,895.50
+Avg Order Val : ₹158,049.13
+────────────────────────────────────────
+[2026-06-25T11:52:39.655+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-06-25T11:52:39.656+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-25T11:52:39.673+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=daily_order_summary, task_id=send_summary_notification, run_id=manual__2026-06-25T11:52:33.503701+00:00, execution_date=20260625T115233, start_date=20260625T115239, end_date=20260625T115239
+[2026-06-25T11:52:39.731+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-25T11:52:39.758+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-25T11:52:39.762+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,21 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method
+ORD-927B8957,CUST-1283,rpradhan@example.net,P007,HP Laptop 15s,1,53132.55,53132.55,2026-06-25T11:00:14.780327,"49/74, Dasgupta Road, Suryapet-521615",debit_card
+ORD-E1BFF321,CUST-5673,xzachariah@example.net,P015,Running Shoes Adidas,2,7743.25,15486.5,2026-06-25T11:24:14.780745,"H.No. 865, Seshadri Street, Uluberia-474766",credit_card
+ORD-0E040823,CUST-6121,aarini54@example.net,P007,HP Laptop 15s,1,56910.69,56910.69,2026-06-25T11:15:14.780915,"00/730, Ramaswamy Path, Madurai-651831",net_banking
+ORD-45F38D3D,CUST-1993,jhalak04@example.org,P010,Canon EOS R50 Camera,3,62110.08,186330.24,2026-06-25T11:38:14.781036,"378, Prabhakar, Bhilwara 594558",credit_card
+ORD-6BE4D57B,CUST-2173,watika73@example.org,P001,iPhone 15 Pro,3,131823.5,395470.5,2026-06-25T11:33:14.781144,"H.No. 50, Mitter Zila, Ahmedabad-273397",credit_card
+ORD-9D8C3CBF,CUST-5238,aradhana51@example.net,P001,iPhone 15 Pro,5,138108.57,690542.85,2026-06-25T11:28:14.781306,"29/870, Doctor Road, Kozhikode-829437",cod
+ORD-CFCFFB0D,CUST-9725,emurthy@example.org,P013,USB-C Hub 7-in-1,2,2381.63,4763.26,2026-06-25T11:29:14.781411,"62/278, Chacko Zila, Amravati-437141",cod
+ORD-242B8D0A,CUST-7851,moreonkar@example.com,P007,HP Laptop 15s,1,53594.4,53594.4,2026-06-25T11:47:14.781521,"077, Tandon Street, Erode 569475",debit_card
+ORD-3A6BEFF6,CUST-4978,galavedika@example.net,P010,Canon EOS R50 Camera,5,59777.32,298886.6,2026-06-25T11:06:14.781652,"H.No. 81, Menon Street, Chapra 313399",net_banking
+ORD-2A783B1B,CUST-9656,manderupadhriti@example.net,P009,Instant Pot Duo,2,10140.34,20280.68,2026-06-25T11:14:14.781772,"H.No. 500, De Nagar, Tezpur-551332",upi
+ORD-57A0CE3E,CUST-7335,lallajanani@example.com,P010,Canon EOS R50 Camera,3,68379.76,205139.28,2026-06-25T11:46:14.781871,"53, Bhardwaj Chowk, Tumkur-578059",debit_card
+ORD-2F2177FF,CUST-8981,vohravansha@example.org,P003,Sony WH-1000XM5 Headphones,1,25398.15,25398.15,2026-06-25T10:54:14.781980,"82/41, Modi, Guwahati 863036",upi
+ORD-8BBE3332,CUST-5303,wbanik@example.com,P007,HP Laptop 15s,2,58703.04,117406.08,2026-06-25T10:59:14.782085,"63/52, Loyal Ganj, Mahbubnagar 288098",debit_card
+ORD-6970FEDF,CUST-1467,hemani80@example.com,P007,HP Laptop 15s,2,51755.64,103511.28,2026-06-25T10:56:14.782191,"09/31, Loke Ganj, Pimpri-Chinchwad-206015",net_banking
+ORD-2B9FE271,CUST-4927,xpillay@example.com,P007,HP Laptop 15s,1,57021.22,57021.22,2026-06-25T11:04:14.782315,"821, Bera Street, Nangloi Jat-496329",upi
+ORD-2EF30F69,CUST-1574,libni85@example.net,P005,Nike Air Max Shoes,4,9832.5,39330.0,2026-06-25T11:02:14.782418,"H.No. 31, Banik Marg, Bharatpur-942997",cod
+ORD-5CA741FE,CUST-4635,vrishtibanerjee@example.com,P013,USB-C Hub 7-in-1,1,2725.11,2725.11,2026-06-25T11:16:14.782527,"742, Pant Nagar, Madurai-534798",credit_card
+ORD-37CA9BB3,CUST-8131,naveen04@example.org,P004,Apple AirPods Pro,4,25020.41,100081.64,2026-06-25T11:39:14.782633,"83, Sridhar Circle, Srikakulam-280154",upi
+ORD-F68582CE,CUST-2895,wrideshvarty@example.net,P005,Nike Air Max Shoes,4,9243.68,36974.72,2026-06-25T11:38:14.782737,"34, Atwal Nagar, Amroha 093711",cod
+ORD-301BA080,CUST-2903,chakradharsandhu@example.net,P015,Running Shoes Adidas,2,8026.76,16053.52,2026-06-25T11:32:14.782843,"51, Amble Chowk, Thrissur 353081",upi

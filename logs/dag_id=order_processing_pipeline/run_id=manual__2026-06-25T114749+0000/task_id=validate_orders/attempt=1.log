@@ -1,0 +1,32 @@
+[2026-06-25T11:47:55.065+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-25T11:47:55.285+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: order_processing_pipeline.validate_orders manual__2026-06-25T11:47:49+00:00 [queued]>
+[2026-06-25T11:47:55.292+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: order_processing_pipeline.validate_orders manual__2026-06-25T11:47:49+00:00 [queued]>
+[2026-06-25T11:47:55.294+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-25T11:47:55.307+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): validate_orders> on 2026-06-25 11:47:49+00:00
+[2026-06-25T11:47:55.319+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=216) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-25T11:47:55.321+0000] {standard_task_runner.py:63} INFO - Started process 218 to run task
+[2026-06-25T11:47:55.320+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'order_processing_pipeline', 'validate_orders', 'manual__2026-06-25T11:47:49+00:00', '--job-id', '19', '--raw', '--subdir', 'DAGS_FOLDER/order_processing_dag.py', '--cfg-path', '/tmp/tmppmtf8wfa']
+[2026-06-25T11:47:55.323+0000] {standard_task_runner.py:91} INFO - Job 19: Subtask validate_orders
+[2026-06-25T11:47:55.372+0000] {task_command.py:426} INFO - Running <TaskInstance: order_processing_pipeline.validate_orders manual__2026-06-25T11:47:49+00:00 [running]> on host 6703679d545e
+[2026-06-25T11:47:55.465+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='order_processing_pipeline' AIRFLOW_CTX_TASK_ID='validate_orders' AIRFLOW_CTX_EXECUTION_DATE='2026-06-25T11:47:49+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-25T11:47:49+00:00'
+[2026-06-25T11:47:55.467+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-25T11:47:55.507+0000] {validators.py:35} INFO - Loaded 30 orders from /opt/***/data/incoming/orders_20260625_114227.csv
+[2026-06-25T11:47:55.513+0000] {validators.py:102} INFO - Validation complete — Valid: 23, Invalid: 7
+[2026-06-25T11:47:55.908+0000] {db_helper.py:130} INFO - Upserted 23 orders for batch batch_20260625_114753
+[2026-06-25T11:47:56.035+0000] {db_helper.py:130} INFO - Upserted 7 orders for batch batch_20260625_114753
+[2026-06-25T11:47:56.036+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_REJECTED] order=ORD-490FBC2C | customer=vedabuch@example.com | Order ORD-490FBC2C — Order Rejected
+[2026-06-25T11:47:56.040+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_REJECTED] order=ORD-4287D473 | customer=not-an-email | Order ORD-4287D473 — Order Rejected
+[2026-06-25T11:47:56.052+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_REJECTED] order=ORD-BA0E4DE1 | customer=not-an-email | Order ORD-BA0E4DE1 — Order Rejected
+[2026-06-25T11:47:56.064+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_REJECTED] order=ORD-A9493ADC | customer=chandran97@example.net | Order ORD-A9493ADC — Order Rejected
+[2026-06-25T11:47:56.075+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_REJECTED] order=ORD-9884F38E | customer=user935@mailinator.com | Order ORD-9884F38E — Order Rejected
+[2026-06-25T11:47:56.085+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_REJECTED] order=ORD-DEEA99AE | customer=malljeremiah@example.net | Order ORD-DEEA99AE — Order Rejected
+[2026-06-25T11:47:56.094+0000] {notifier.py:57} WARNING - [WARNING] [ORDER_REJECTED] order=ORD-437FC796 | customer=qabil50@example.com | Order ORD-437FC796 — Order Rejected
+[2026-06-25T11:47:56.152+0000] {order_processing_dag.py:124} INFO - ✅ Validation — Valid: 23, Invalid: 7
+[2026-06-25T11:47:56.153+0000] {python.py:237} INFO - Done. Returned value was: {'valid': 23, 'invalid': 7}
+[2026-06-25T11:47:56.154+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-25T11:47:56.174+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=order_processing_pipeline, task_id=validate_orders, run_id=manual__2026-06-25T11:47:49+00:00, execution_date=20260625T114749, start_date=20260625T114755, end_date=20260625T114756
+[2026-06-25T11:47:56.217+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 0
+[2026-06-25T11:47:56.248+0000] {taskinstance.py:3498} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2026-06-25T11:47:56.250+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

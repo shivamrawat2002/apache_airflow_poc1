@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-06-25T11:51:34.837186Z",
+  "summary": {
+    "total_orders": 100,
+    "total_revenue": 15936273.92,
+    "shipped": 0,
+    "cancelled": 75,
+    "fraud_flagged": 10,
+    "rejected": 15,
+    "total_fraud": 10,
+    "avg_order_value": 159362.74
+  },
+  "status_breakdown": {
+    "shipped": 0,
+    "cancelled": 75,
+    "fraud_flagged": 10,
+    "rejected": 15
+  }
+}

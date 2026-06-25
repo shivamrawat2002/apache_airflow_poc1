@@ -1,0 +1,52 @@
+[2026-06-25T11:53:41.411+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-25T11:53:41.451+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: order_processing_pipeline.order_checks.detect_fraud manual__2026-06-25T11:53:18+00:00 [queued]>
+[2026-06-25T11:53:41.735+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: order_processing_pipeline.order_checks.detect_fraud manual__2026-06-25T11:53:18+00:00 [queued]>
+[2026-06-25T11:53:41.736+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-25T11:53:41.750+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): order_checks.detect_fraud> on 2026-06-25 11:53:18+00:00
+[2026-06-25T11:53:41.766+0000] {warnings.py:110} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:61: DeprecationWarning: This process (pid=556) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2026-06-25T11:53:41.769+0000] {standard_task_runner.py:63} INFO - Started process 562 to run task
+[2026-06-25T11:53:41.768+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'order_processing_pipeline', 'order_checks.detect_fraud', 'manual__2026-06-25T11:53:18+00:00', '--job-id', '108', '--raw', '--subdir', 'DAGS_FOLDER/order_processing_dag.py', '--cfg-path', '/tmp/tmpgu1gpssa']
+[2026-06-25T11:53:41.772+0000] {standard_task_runner.py:91} INFO - Job 108: Subtask order_checks.detect_fraud
+[2026-06-25T11:53:41.834+0000] {task_command.py:426} INFO - Running <TaskInstance: order_processing_pipeline.order_checks.detect_fraud manual__2026-06-25T11:53:18+00:00 [running]> on host 6703679d545e
+[2026-06-25T11:53:41.947+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='order_processing_pipeline' AIRFLOW_CTX_TASK_ID='order_checks.detect_fraud' AIRFLOW_CTX_EXECUTION_DATE='2026-06-25T11:53:18+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-25T11:53:18+00:00'
+[2026-06-25T11:53:41.949+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-25T11:53:42.030+0000] {fraud_detector.py:88} INFO - Fraud detection complete — Clean: 31, Flagged: 6 (avg score: 0.284)
+[2026-06-25T11:53:42.141+0000] {db_helper.py:130} INFO - Upserted 6 orders for batch batch_20260625_115333
+[2026-06-25T11:53:42.142+0000] {notifier.py:57} WARNING - [WARNING] [FRAUD_ALERT] order=ORD-FBD7B7BA | customer=user249@mailinator.com | Order ORD-FBD7B7BA — Fraud Alert
+[2026-06-25T11:53:42.147+0000] {notifier.py:57} WARNING - [WARNING] [FRAUD_ALERT] order=ORD-92279BD8 | customer=aratta@example.net | Order ORD-92279BD8 — Fraud Alert
+[2026-06-25T11:53:42.158+0000] {notifier.py:57} WARNING - [WARNING] [FRAUD_ALERT] order=ORD-320FE0D4 | customer=user950@mailinator.com | Order ORD-320FE0D4 — Fraud Alert
+[2026-06-25T11:53:42.168+0000] {notifier.py:57} WARNING - [WARNING] [FRAUD_ALERT] order=ORD-796812C0 | customer=snigam@example.net | Order ORD-796812C0 — Fraud Alert
+[2026-06-25T11:53:42.181+0000] {notifier.py:57} WARNING - [WARNING] [FRAUD_ALERT] order=ORD-CAACD8AD | customer=fkunda@example.com | Order ORD-CAACD8AD — Fraud Alert
+[2026-06-25T11:53:42.191+0000] {notifier.py:57} WARNING - [WARNING] [FRAUD_ALERT] order=ORD-468AE6DD | customer=oshapall@example.net | Order ORD-468AE6DD — Fraud Alert
+[2026-06-25T11:53:42.726+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-25T11:53:42.727+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 400, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/order_processing_dag.py", line 224, in task_detect_fraud
+    bulk_upsert(clean_df, batch_id=batch_id)
+  File "/opt/airflow/dags/utils/db_helper.py", line 129, in bulk_upsert
+    upsert_order(row.to_dict(), batch_id=batch_id)
+  File "/opt/airflow/dags/utils/db_helper.py", line 118, in upsert_order
+    conn.commit()
+sqlite3.OperationalError: disk I/O error
+[2026-06-25T11:53:42.750+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=order_processing_pipeline, task_id=order_checks.detect_fraud, run_id=manual__2026-06-25T11:53:18+00:00, execution_date=20260625T115318, start_date=20260625T115341, end_date=20260625T115342
+[2026-06-25T11:53:42.777+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 108 for task order_checks.detect_fraud (disk I/O error; 562)
+[2026-06-25T11:53:42.828+0000] {local_task_job_runner.py:240} INFO - Task exited with return code 1
+[2026-06-25T11:53:42.884+0000] {taskinstance.py:3498} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-25T11:53:42.889+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,2 @@
+# This directory is watched by the Airflow FileSensor for new order CSVs.
+# Drop generated order files here using: python scripts/generate_orders.py

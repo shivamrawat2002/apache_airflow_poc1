@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce Order Pipeline — Live Dashboard</title>
+  <meta name="description" content="Real-time order processing dashboard for the Apache Airflow E-commerce POC. Shows live order status, revenue metrics, fraud detection, and pipeline health." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ── Background ───────────────────────────────────────────────── -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- ── Header ───────────────────────────────────────────────────── -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon">⚡</div>
+        <div>
+          <h1 class="brand-title">OrderFlow<span class="brand-accent"> Pipeline</span></h1>
+          <p class="brand-sub">Apache Airflow · Live Dashboard</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="status-badge" id="status-badge">
+          <span class="pulse-dot"></span>
+          <span id="status-text">Connecting…</span>
+        </div>
+        <div class="refresh-info">
+          <span class="icon">🔄</span>
+          <span>Auto-refresh <strong>30s</strong></span>
+        </div>
+        <button class="btn-refresh" id="btn-refresh" onclick="loadData()">Refresh Now</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Main ─────────────────────────────────────────────────────── -->
+  <main class="main">
+
+    <!-- ── KPI Cards ─────────────────────────────────────────────── -->
+    <section class="kpi-grid" aria-label="Key Performance Indicators">
+      <div class="kpi-card kpi-total" id="kpi-total">
+        <div class="kpi-icon">📦</div>
+        <div class="kpi-body">
+          <span class="kpi-label">Total Orders</span>
+          <span class="kpi-value" id="kpi-total-val">—</span>
+          <span class="kpi-sub" id="kpi-total-sub">All time</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-revenue" id="kpi-revenue">
+        <div class="kpi-icon">💰</div>
+        <div class="kpi-body">
+          <span class="kpi-label">Total Revenue</span>
+          <span class="kpi-value" id="kpi-revenue-val">—</span>
+          <span class="kpi-sub" id="kpi-revenue-sub">Shipped orders</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-shipped" id="kpi-shipped">
+        <div class="kpi-icon">🚚</div>
+        <div class="kpi-body">
+          <span class="kpi-label">Shipped</span>
+          <span class="kpi-value" id="kpi-shipped-val">—</span>
+          <span class="kpi-sub" id="kpi-shipped-sub">Successfully fulfilled</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-fraud" id="kpi-fraud">
+        <div class="kpi-icon">🚨</div>
+        <div class="kpi-body">
+          <span class="kpi-label">Fraud Flagged</span>
+          <span class="kpi-value" id="kpi-fraud-val">—</span>
+          <span class="kpi-sub" id="kpi-fraud-sub">Blocked by detection</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-cancelled" id="kpi-cancelled">
+        <div class="kpi-icon">❌</div>
+        <div class="kpi-body">
+          <span class="kpi-label">Cancelled</span>
+          <span class="kpi-value" id="kpi-cancelled-val">—</span>
+          <span class="kpi-sub" id="kpi-cancelled-sub">Failed checks</span>
+        </div>
+      </div>
+      <div class="kpi-card kpi-avg" id="kpi-avg">
+        <div class="kpi-icon">📊</div>
+        <div class="kpi-body">
+          <span class="kpi-label">Avg Order Value</span>
+          <span class="kpi-value" id="kpi-avg-val">—</span>
+          <span class="kpi-sub" id="kpi-avg-sub">Per order</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Charts Row ────────────────────────────────────────────── -->
+    <section class="charts-row" aria-label="Charts">
+
+      <div class="chart-card chart-donut">
+        <div class="chart-header">
+          <h2 class="chart-title">Order Status Breakdown</h2>
+          <span class="chart-badge">Live</span>
+        </div>
+        <div class="chart-body donut-wrapper">
+          <canvas id="statusChart" aria-label="Order status donut chart"></canvas>
+          <div class="donut-center" id="donut-center">
+            <span class="donut-num" id="donut-num">0</span>
+            <span class="donut-lbl">Total</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chart-card chart-bar">
+        <div class="chart-header">
+          <h2 class="chart-title">Orders by Category</h2>
+          <span class="chart-badge">Aggregated</span>
+        </div>
+        <div class="chart-body">
+          <canvas id="categoryChart" aria-label="Orders by category bar chart"></canvas>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ── Pipeline Flow ─────────────────────────────────────────── -->
+    <section class="pipeline-section" aria-label="Pipeline stages">
+      <h2 class="section-title">Pipeline Stage Health</h2>
+      <div class="pipeline-stages" id="pipeline-stages">
+        <!-- Rendered by JS -->
+      </div>
+    </section>
+
+    <!-- ── Recent Orders Table ──────────────────────────────────── -->
+    <section class="table-section" aria-label="Recent orders">
+      <div class="table-header-row">
+        <h2 class="section-title">Recent Orders</h2>
+        <div class="table-filters">
+          <button class="filter-btn active" data-filter="all" onclick="filterTable('all', this)">All</button>
+          <button class="filter-btn" data-filter="shipped"      onclick="filterTable('shipped', this)">Shipped</button>
+          <button class="filter-btn" data-filter="cancelled"    onclick="filterTable('cancelled', this)">Cancelled</button>
+          <button class="filter-btn" data-filter="fraud_flagged" onclick="filterTable('fraud_flagged', this)">Fraud</button>
+          <button class="filter-btn" data-filter="rejected"     onclick="filterTable('rejected', this)">Rejected</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="orders-table" id="orders-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Product</th>
+              <th>Customer</th>
+              <th>Amount</th>
+              <th>Payment</th>
+              <th>Status</th>
+              <th>Fraud Score</th>
+              <th>Timestamp</th>
+            </tr>
+          </thead>
+          <tbody id="orders-tbody">
+            <tr class="empty-row"><td colspan="8">Loading orders…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ── Notification Feed ─────────────────────────────────────── -->
+    <section class="notif-section" aria-label="Notification feed">
+      <div class="notif-header">
+        <h2 class="section-title">Notification Feed</h2>
+        <span class="notif-count" id="notif-count">0 events</span>
+      </div>
+      <div class="notif-list" id="notif-list">
+        <div class="notif-empty">No notifications yet. Run the pipeline!</div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ───────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <span>Apache Airflow E-commerce POC</span>
+    <span class="footer-sep">·</span>
+    <span>Last updated: <strong id="last-updated">—</strong></span>
+    <span class="footer-sep">·</span>
+    <a href="http://localhost:8080" target="_blank" class="footer-link">Open Airflow UI →</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

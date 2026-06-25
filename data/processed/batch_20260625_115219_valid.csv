@@ -1,0 +1,16 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method,validation_error,status,fraud_score,fraud_flagged
+ORD-1FDC0C26,CUST-9841,sameshmanda@example.com,P004,Apple AirPods Pro,3,22790.0,68370.0,2026-06-25T11:46:47.467972,"H.No. 97, Ramanathan Ganj, Bihar Sharif 862468",upi,,fraud_cleared,0.35,False
+ORD-5612CA44,CUST-9274,rkurian@example.org,P007,HP Laptop 15s,1,58196.46,58196.46,2026-06-25T10:52:47.468146,"17/550, Bobal Path, Kavali 425708",credit_card,,fraud_cleared,0.35,False
+ORD-E4BACB5F,CUST-3408,itiwari@example.org,P005,Nike Air Max Shoes,1,9567.34,9567.34,2026-06-25T11:00:47.468287,"H.No. 300, Cheema Zila, Rajkot 533894",debit_card,,fraud_cleared,0.0,False
+ORD-F59E52BE,CUST-8498,gaurangisundaram@example.net,P005,Nike Air Max Shoes,4,9445.59,37782.36,2026-06-25T11:27:47.468376,"56/26, Choudhry Circle, Jorhat 849730",cod,,fraud_cleared,0.3,False
+ORD-2E4F4E87,CUST-7135,vyanjana03@example.org,P015,Running Shoes Adidas,3,7394.48,22183.44,2026-06-25T10:54:47.468462,"30/37, Sahni, Tezpur 321967",upi,,fraud_cleared,0.0,False
+ORD-7DB672EA,CUST-9603,mbutala@example.org,P010,Canon EOS R50 Camera,5,60185.16,300925.8,2026-06-25T11:39:47.468584,"00, Sundaram Ganj, Kurnool-823861",upi,,fraud_cleared,0.35,False
+ORD-F6EF979E,CUST-7266,nigamabhiram@example.net,P012,Gaming Chair DXRacer,4,23913.9,95655.6,2026-06-25T11:21:47.468661,"19/45, Vaidya Zila, Giridih-123611",wallet,,fraud_cleared,0.35,False
+ORD-92A4C938,CUST-4740,frederick53@example.com,P014,Coffee Maker Philips,5,6960.61,34803.05,2026-06-25T11:40:47.468741,"503, Jha Nagar, Mysore 943571",cod,,fraud_cleared,0.3,False
+ORD-45BB2520,CUST-3851,sneha92@example.org,P012,Gaming Chair DXRacer,4,20307.51,81230.04,2026-06-25T11:22:47.468811,"28, Sawhney Road, Imphal 024617",net_banking,,fraud_cleared,0.35,False
+ORD-F4EE1255,CUST-5578,udarsh72@example.net,P007,HP Laptop 15s,3,57941.89,173825.67,2026-06-25T11:46:47.468881,"24/319, Arora Street, Sambhal-147604",wallet,,fraud_cleared,0.35,False
+ORD-CDD92810,CUST-2163,udani@example.org,P004,Apple AirPods Pro,3,24988.7,74966.1,2026-06-25T11:08:47.468947,"59/74, Om Ganj, Rourkela 402014",upi,,fraud_cleared,0.35,False
+ORD-D6BF906B,CUST-1168,tanvi87@example.com,P013,USB-C Hub 7-in-1,5,2479.61,12398.05,2026-06-25T11:41:47.469235,"H.No. 64, Hayre Circle, Amravati-087917",wallet,,fraud_cleared,0.0,False
+ORD-0876D667,CUST-8533,bhagatlipika@example.com,P014,Coffee Maker Philips,3,5858.87,17576.61,2026-06-25T11:17:47.469562,"666, Bhatia, Amaravati-167545",upi,,fraud_cleared,0.0,False
+ORD-EFAAA607,CUST-5898,girishbumb@example.com,P001,iPhone 15 Pro,2,135994.7,271989.4,2026-06-25T11:45:47.469646,"15/37, Narula Nagar, Nagaon-562757",debit_card,,fraud_cleared,0.35,False
+ORD-C8A2D89B,CUST-3020,nakshdhillon@example.com,P012,Gaming Chair DXRacer,4,21527.29,86109.16,2026-06-25T11:14:47.469796,"H.No. 033, Korpal Road, Guntur 568953",debit_card,,fraud_cleared,0.35,False

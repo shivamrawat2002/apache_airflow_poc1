@@ -1,0 +1,19 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method,validation_error,status,fraud_score,fraud_flagged
+ORD-8762878A,CUST-1381,inarula@example.com,P008,Kindle Paperwhite,3,15015.75,45047.25,2026-06-25T11:26:51.922791,"06, Bava, Kavali 018901",debit_card,,fraud_cleared,0.15,False
+ORD-50CF0D68,CUST-9326,pauzarna@example.org,P004,Apple AirPods Pro,5,23656.47,118282.35,2026-06-25T11:50:51.922930,"99/018, Murthy Marg, Bhind-203881",debit_card,,fraud_cleared,0.35,False
+ORD-2CD6651B,CUST-4793,tpillay@example.com,P006,Levi's 501 Jeans,1,3263.96,3263.96,2026-06-25T11:11:51.923010,"53/88, Chopra Circle, Ramgarh 258549",net_banking,,fraud_cleared,0.0,False
+ORD-54C52FD8,CUST-6019,mandpahal@example.org,P011,Yoga Mat Premium,5,1307.5,6537.5,2026-06-25T10:54:51.923082,"02, Sani Path, Nagpur-109456",debit_card,,fraud_cleared,0.0,False
+ORD-2EC76D6C,CUST-9615,rgokhale@example.com,P008,Kindle Paperwhite,4,26958.65,107834.6,2026-06-25T10:55:51.923152,"H.No. 634, Chakrabarti Nagar, Dhanbad 452790",upi,,fraud_cleared,0.35,False
+ORD-2A2DDAC2,CUST-8151,gavin73@example.org,P003,Sony WH-1000XM5 Headphones,2,23823.6,47647.2,2026-06-25T11:18:51.923223,"03/70, Ben Chowk, Kota-135184",debit_card,,fraud_cleared,0.15,False
+ORD-59299831,CUST-4075,anandyatin@example.org,P010,Canon EOS R50 Camera,3,69751.95,209255.85,2026-06-25T10:55:51.923359,"H.No. 756, Ratti Road, Hajipur-441038",credit_card,,fraud_cleared,0.35,False
+ORD-75AE5634,CUST-5360,xdua@example.org,P007,HP Laptop 15s,4,59290.36,237161.44,2026-06-25T11:10:51.923423,"10/69, Mital Ganj, Kollam 711820",upi,,fraud_cleared,0.35,False
+ORD-6DDEE05D,CUST-7631,cbhatti@example.com,P009,Instant Pot Duo,1,9245.11,9245.11,2026-06-25T11:50:51.923489,"H.No. 481, Rattan Street, Tadipatri-015360",debit_card,,fraud_cleared,0.0,False
+ORD-800B8226,CUST-2722,pranit95@example.net,P004,Apple AirPods Pro,2,26565.34,53130.68,2026-06-25T11:16:51.923550,"99, Batta Marg, Proddatur-918259",upi,,fraud_cleared,0.35,False
+ORD-13F1F360,CUST-8257,amaira63@example.org,P012,Gaming Chair DXRacer,1,23397.24,23397.24,2026-06-25T11:22:51.923612,"29/40, Grewal Zila, Nashik-455442",cod,,fraud_cleared,0.15,False
+ORD-E4A414AE,CUST-3321,mannoviya@example.com,P004,Apple AirPods Pro,3,23990.66,71971.98,2026-06-25T11:44:51.923676,"33/30, Bhattacharyya Street, Dehri-950564",wallet,,fraud_cleared,0.35,False
+ORD-BD0322F9,CUST-3295,osha02@example.org,P007,HP Laptop 15s,1,53483.39,53483.39,2026-06-25T11:13:51.923747,"H.No. 12, Goel Chowk, Nellore-808330",wallet,,fraud_cleared,0.35,False
+ORD-0FA17405,CUST-3715,manneojas@example.com,P004,Apple AirPods Pro,5,24866.44,124332.2,2026-06-25T11:17:51.923820,"H.No. 41, Chand Circle, Ambattur-969529",net_banking,,fraud_cleared,0.35,False
+ORD-FF8D3252,CUST-1569,wrideshbala@example.org,P011,Yoga Mat Premium,2,1421.71,2843.42,2026-06-25T11:16:51.923928,"41/97, Tak Chowk, Nagaon-901163",wallet,,fraud_cleared,0.0,False
+ORD-12F4DE5E,CUST-4521,ishaanghosh@example.com,P011,Yoga Mat Premium,5,1423.87,7119.35,2026-06-25T11:41:51.924018,"76/648, Tripathi Path, Hubli–Dharwad-994278",wallet,,fraud_cleared,0.0,False
+ORD-717603C9,CUST-7364,chavvisane@example.org,P011,Yoga Mat Premium,3,1266.37,3799.11,2026-06-25T11:04:51.924090,"81, Atwal Path, Ahmednagar 517218",credit_card,,fraud_cleared,0.0,False
+ORD-A0E38E63,CUST-6958,cben@example.org,P012,Gaming Chair DXRacer,1,131510.23,131510.23,2026-06-25T11:34:51.924155,"46/08, Kannan, Mau 050495",debit_card,,fraud_cleared,0.35,False

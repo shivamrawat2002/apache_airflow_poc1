@@ -1,0 +1,21 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method
+ORD-8457C996,CUST-3278,finn64@example.org,P011,Yoga Mat Premium,4,1268.5,5074.0,2026-06-25T11:42:30.113505,"37/584, Upadhyay Path, Tirunelveli-731126",cod
+ORD-9666467A,CUST-4650,user104@mailinator.com,P001,iPhone 15 Pro,2,142588.78,285177.56,2026-06-25T11:39:30.113713,"H.No. 37, Dutt Street, Anantapuram-669322",wallet
+ORD-C207C197,CUST-1862,uppalanthony@example.org,P004,Apple AirPods Pro,3,23431.11,70293.33,2026-06-25T11:44:30.113842,"22, Iyer Circle, Guna 808723",upi
+ORD-07512DDB,CUST-7233,bhargavaekavir@example.org,P007,HP Laptop 15s,3,58774.56,176323.68,2026-06-25T11:30:30.113950,"H.No. 898, Som Path, Mango-785858",cod
+ORD-EBE7E005,CUST-4427,khoslatarak@example.com,P014,Coffee Maker Philips,29,6371.83,184783.07,2026-06-25T11:10:30.114060,"727, Kar, Bharatpur 673727",credit_card
+ORD-5DD3C494,CUST-1718,mahajannidhi@example.net,P002,Samsung Galaxy S24,1,81647.57,81647.57,2026-06-25T11:25:30.114156,"H.No. 823, Madan Street, Kirari Suleman Nagar-272515",debit_card
+ORD-5B435B63,CUST-1068,fitan84@example.net,P006,Levi's 501 Jeans,32,3723.86,119163.52,2026-06-25T10:53:30.114227,"23/282, D’Alia Ganj, Ghaziabad-836746",net_banking
+ORD-773DA1F4,CUST-3112,mitterzashil@example.net,P003,Sony WH-1000XM5 Headphones,37,26422.39,977628.43,2026-06-25T11:28:30.114307,"68/40, Loke Circle, Durg 482024",cod
+ORD-DF9642A1,CUST-7863,not-an-email,P014,Coffee Maker Philips,43,6508.35,279859.05,2026-06-25T11:12:30.114380,"H.No. 46, Parikh Marg, Srikakulam 242939",upi
+ORD-A75A4CD5,CUST-5174,karioviya@example.org,P001,iPhone 15 Pro,3,141870.01,425610.03,2026-06-25T10:59:30.114449,"H.No. 42, Sharaf Nagar, Ozhukarai-796262",credit_card
+ORD-6698F0D5,CUST-4707,sarafsaanvi@example.net,P001,iPhone 15 Pro,2,49422.12,98844.24,2026-06-25T11:21:30.114517,"14/02, Tailor Ganj, Tenali 205628",upi
+ORD-242ED831,CUST-2630,wdesai@example.com,P007,HP Laptop 15s,-9,49985.22,149955.66,2026-06-25T11:43:30.114587,"25, Mishra Nagar, Kottayam-488022",wallet
+ORD-DF523909,CUST-9489,aarush88@example.com,P009,Instant Pot Duo,3,10432.69,31298.07,2026-06-25T10:51:30.114689,"429, Doshi Nagar, Silchar-775229",wallet
+ORD-D2AD93AD,CUST-9420,ibhargava@example.org,P009,Instant Pot Duo,3,9393.72,28181.16,2026-06-25T11:33:30.114758,"879, Pant Street, Ratlam 465359",credit_card
+ORD-3D7FFE92,CUST-5365,tthakkar@example.org,P011,Yoga Mat Premium,3,1212.53,3637.59,2026-06-25T11:41:30.114822,"16/18, Mann Nagar, Karimnagar 216154",cod
+ORD-3C140312,CUST-5133,bawaaradhana@example.org,P012,Gaming Chair DXRacer,3,20255.05,60765.15,2026-06-25T11:10:30.115012,"H.No. 77, Mallick Road, Nashik-517584",credit_card
+ORD-C07638DA,CUST-3377,not-an-email,P006,Levi's 501 Jeans,1,3227.19,3227.19,2026-06-25T11:45:30.115098,"H.No. 16, Bains Nagar, Dibrugarh 118966",debit_card
+ORD-667D1DD2,CUST-5331,ynarasimhan@example.org,P009,Instant Pot Duo,3,10479.41,31438.23,2026-06-25T11:33:30.115166,"21/78, Choudhury, Burhanpur 046484",upi
+ORD-158D2ADF,CUST-3778,tarak65@example.com,P014,Coffee Maker Philips,2,5891.55,11783.1,2026-06-25T10:48:30.115231,"93/37, Sarma Path, Medininagar-149075",debit_card
+ORD-17F0EF0D,CUST-7514,yatin99@example.net,P003,Sony WH-1000XM5 Headphones,1,25255.63,25255.63,2026-06-25T11:16:30.115300,"93/06, Kohli Street, Ballia 607565",upi

@@ -1,0 +1,14 @@
+order_id,customer_id,customer_email,product_id,product_name,quantity,unit_price,total_amount,order_timestamp,shipping_address,payment_method,validation_error,status
+ORD-85220DCD,CUST-7543,user598@mailinator.com,P002,Samsung Galaxy S24,-6,78787.42,236362.26,2026-06-25T11:23:59.735479,"56, Suresh Path, Chennai 795757",credit_card,quantity must be > 0,rejected
+ORD-EE01CA9E,CUST-5709,user581@mailinator.com,P002,Samsung Galaxy S24,4,72338.95,289355.8,2026-06-25T11:13:59.735619,"H.No. 78, Walia Circle, Udaipur-382321",crypto_lol,invalid payment_method: crypto_lol,rejected
+ORD-DE9671AA,CUST-9784,dev00@example.net,P003,Sony WH-1000XM5 Headphones,1,25726.02,25726.02,2026-06-25T11:04:59.735824,"15/879, Chandra Path, Kishanganj 488681",crypto_lol,invalid payment_method: crypto_lol,rejected
+ORD-CD047FA0,CUST-8248,kalpitseshadri@example.net,P007,HP Laptop 15s,-2,51602.54,51602.54,2026-06-25T11:38:59.735891,"H.No. 115, Yadav Street, Akola 126636",net_banking,quantity must be > 0,rejected
+ORD-97F14268,CUST-2740,siddharth44@example.com,P011,Yoga Mat Premium,1,1221.07,1221.07,2026-06-25T11:06:59.736023,"69/076, Garg, Gangtok-150058",crypto_lol,invalid payment_method: crypto_lol,rejected
+ORD-BF50ACCA,CUST-4784,not-an-email,P012,Gaming Chair DXRacer,4,22487.92,89951.68,2026-06-25T11:36:59.736491,"628, Sibal Zila, Karaikudi 461558",upi,invalid customer_email,rejected
+ORD-B5037E6E,CUST-4208,htoor@example.com,P015,Running Shoes Adidas,-4,6967.33,6967.33,2026-06-25T10:58:59.736928,"92/185, Vasa Chowk, Muzaffarpur-238928",net_banking,quantity must be > 0,rejected
+ORD-6F1379FD,CUST-8268,user555@mailinator.com,P013,USB-C Hub 7-in-1,1,0.0,0.0,2026-06-25T11:46:59.737177,"82, Narayanan Circle, Dehradun 100769",upi,unit_price must be > 0; total_amount must be > 0,rejected
+ORD-387520B7,CUST-6278,kiaan55@example.org,P013,USB-C Hub 7-in-1,-8,2668.84,13344.2,2026-06-25T11:13:59.737898,"064, Seshadri Ganj, Tiruchirappalli 842566",wallet,quantity must be > 0,rejected
+ORD-16CCFCBE,CUST-2595,parekhyashasvi@example.com,P002,Samsung Galaxy S24,4,73753.23,295012.92,2026-06-25T11:38:59.738020,"64/874, Sagar Ganj, Hazaribagh 314279",crypto_lol,invalid payment_method: crypto_lol,rejected
+ORD-2AE5E85A,CUST-8906,georgesavant@example.com,P015,Running Shoes Adidas,4,7111.49,28445.96,2026-06-25T11:37:59.738148,"H.No. 359, Naidu Street, Madanapalle-737193",crypto_lol,invalid payment_method: crypto_lol,rejected
+ORD-36C4D3D6,CUST-2531,user767@mailinator.com,P013,USB-C Hub 7-in-1,2,2678.42,5356.84,2026-06-25T11:17:59.738283,,cod,missing shipping_address,rejected
+ORD-8D3CFA63,CUST-3051,williamwalia@example.org,P002,Samsung Galaxy S24,2,76304.54,152609.08,2026-06-25T11:46:59.738504,,net_banking,missing shipping_address,rejected
